@@ -23,6 +23,8 @@ pm2 logs valas-bot
 ```
 
 Perintah terakhir menampilkan QR pairing pada terminal. Setelah pairing berhasil, bot tetap berjalan di latar belakang melalui PM2 meskipun terminal ditutup. Jalankan `pm2 save` secara berkala setelah perubahan konfigurasi agar daftar proses tersimpan untuk booting berikutnya.
+ 
+ ---
 
 ### Windows
 
@@ -46,6 +48,8 @@ pm2 logs valas-bot
 
 PM2 di Windows tidak berjalan otomatis saat sistem dinyalakan. Apabila start otomatis saat boot diperlukan, gunakan Task Scheduler untuk menjalankan `pm2 resurrect`.
 
+---
+
 ### Termux (Android)
 
 ```bash
@@ -63,6 +67,8 @@ Binary ffmpeg bawaan package `@ffmpeg-installer/ffmpeg` tidak tersedia untuk And
 
 Catatan: beberapa package native (sharp dan better-sqlite3) menyediakan prebuild untuk glibc. Apabila salah satunya gagal dimuat di Termux native, jalankan bot di dalam lingkungan Ubuntu melalui `proot-distro login ubuntu`, lalu ikuti langkah-langkah VPS di dalamnya.
 
+---
+
 ### Panel (Pterodactyl)
 
 1. Buat server dengan egg Node.js versi 20 atau lebih baru. Sumber daya yang disarankan adalah RAM minimal 1 GB (2 GB lebih aman karena sharp, ffmpeg, dan Tesseract memakai memori) dan disk minimal 2 GB.
@@ -77,6 +83,8 @@ npm install
 5. Jangan menjalankan PM2 di dalam panel. Panel sudah mengelola satu proses utama per server; apabila proses tersebut berhenti, jalankan ulang server dari console panel.
 
 Satu hal yang penting: bot hanya boleh berjalan dalam **satu instance**. Terkait hal ini tersedia lock berkas di `session/.bot.lock`; apabila bot dijalankan dua kali (misalnya secara manual dan melalui PM2), proses kedua akan berhenti dengan pesan yang jelas. Ketentuan ini disengaja, karena dua proses yang memakai sesi yang sama akan saling menendang koneksinya secara terus-menerus.
+ 
+ ---
 
 ## Konfigurasi
 
@@ -96,11 +104,15 @@ Dua folder berikut tidak boleh dihapus sembarangan. Folder `session/` berisi ses
 
 Berkaitan dengan reload, perubahan pada plugin, `settings.js`, dan `handler.js` langsung berlaku tanpa restart. Apabila file di `lib/`, `scrape/`, atau `index.js` diubah, bot akan restart dengan sendirinya. Restart manual tetap diperlukan hanya setelah memasang package baru melalui `npm install`.
 
+---
+
 ## Command
 
 Command diketikkan di chat bot, baik melalui DM maupun grup, dengan menggunakan prefix. Command `.menu` selalu menampilkan daftar yang aktif pada saat itu, sehingga apabila nama command kurang yakin, menu tersebut dapat dijadikan acuan.
 
 Tingkat izin terdiri atas **member** (semua pengguna), **admin** (admin grup atau owner bot), dan **owner** (owner bot saja). Fitur pengelolaan grup juga mensyaratkan bot berstatus admin grup.
+
+---
 
 ### Umum
 
@@ -109,6 +121,8 @@ Tingkat izin terdiri atas **member** (semua pengguna), **admin** (admin grup ata
 | `.menu` | `help` | Menu utama. |
 | `.ping` | `p` | Memeriksa apakah bot hidup, sekaligus menampilkan informasi performa dan server. |
 | `.owner` | `ownerlist` | Kartu kontak owner. |
+
+---
 
 ### Downloader
 
@@ -126,6 +140,7 @@ Tingkat izin terdiri atas **member** (semua pengguna), **admin** (admin grup ata
 
 Batas unduhan kira-kira adalah sebagai berikut: audio 64 MB, video 100 MB, dan gambar 16 MB. Scraper pihak ketiga (tikwm, Facebook, Videy, dan API publik) dapat berubah sewaktu-waktu. Apabila salah satu layanan tersebut tidak tersedia, bot akan membalas dengan pesan kesalahan yang jelas, bukan diam tanpa respons.
 
+---
 ### Grup
 
 #### Info dan Penyebutan
@@ -177,6 +192,8 @@ Member yang bergabung, keluar, dipromosikan, atau diturunkan jabatannya secara o
 | `.join <link/kode undangan>` | Bot bergabung ke grup melalui tautan undangan. |
 | `.leave` | Bot keluar dari grup ini (khusus owner). |
 
+---
+
 ### Sticker dan Tools
 
 | Command | Alias | Keterangan |
@@ -208,6 +225,8 @@ Member yang bergabung, keluar, dipromosikan, atau diturunkan jabatannya secara o
 | `.pinterest <kata>` | `pin`, `gambar`, `img` | Mencari gambar dari Pinterest; apabila tidak ditemukan, pencarian dilanjutkan ke Bing Images. Hasilnya dikirim sebagai carousel kartu yang dapat digeser; setiap kartu memuat gambar, judul, tombol untuk membuka sumber, dan tombol untuk mengirim gambar penuhnya. |
 
 Watermark bawaan stiker mengikuti `sticker.packName` dan `sticker.author` dalam `settings.js`. Ukuran hasil stiker selalu dijaga di bawah sekitar 1 MB dengan penurunan kualitas otomatis, agar tidak terkena error 413 dari WhatsApp.
+
+---
 
 ### Owner
 
@@ -261,6 +280,8 @@ export default {
 ```
 
 Berkas plugin baru langsung termuat tanpa restart. Helper yang digunakan oleh banyak fitur — pengiriman media, pengunduhan buffer, reaction, tombol, dan metadata grup — dikumpulkan di `lib/myfunct.js`; apabila suatu helper digunakan lebih dari sekali, tempatkanlah di sana daripada menyalin-tempel antarplugin. Scraper yang mengambil data dari situs atau API ditempatkan di `scrape/`.
+
+---
 
 ## Kredit
 
