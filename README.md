@@ -112,8 +112,6 @@ Command diketikkan di chat bot, baik melalui DM maupun grup, dengan menggunakan 
 
 Tingkat izin terdiri atas **member** (semua pengguna), **admin** (admin grup atau owner bot), dan **owner** (owner bot saja). Fitur pengelolaan grup juga mensyaratkan bot berstatus admin grup.
 
----
-
 ### Umum
 
 | Command | Alias | Keterangan |
