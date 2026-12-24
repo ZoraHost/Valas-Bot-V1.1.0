@@ -1,0 +1,293 @@
+{
+  "commands": {
+    "stats": 1,
+    "play": 37,
+    "tiktok": 56,
+    "menu": 30,
+    "saudio": 6,
+    "ping": 10,
+    "restart": 3,
+    "owner": 2,
+    "mediafire": 5,
+    "pinterest": 2,
+    "tupai": 1,
+    "earrape": 1,
+    "smooth": 1,
+    "bratvid": 3,
+    "hd": 13,
+    "sticker": 6,
+    "rvo": 5,
+    "faketweet": 2,
+    "facebook": 7,
+    "get": 7,
+    "tourl": 1,
+    "idch": 3,
+    "idgc": 1,
+    "promote": 1,
+    "brat": 4,
+    "afk": 1,
+    "toimg": 1
+  },
+  "groups": {
+    "120363430782858092@g.us": {
+      "messages": 401,
+      "commands": 32,
+      "warns": 0,
+      "name": "C:\\Users\\ZFZ"
+    },
+    "120363168077173781@g.us": {
+      "messages": 1271,
+      "commands": 144,
+      "warns": 0,
+      "name": "ヅBot Community🤖"
+    },
+    "120363427844893064@g.us": {
+      "messages": 50,
+      "commands": 32,
+      "warns": 0,
+      "name": "Bot Zora (TEST)"
+    },
+    "120363415552526726@g.us": {
+      "messages": 2,
+      "commands": 0,
+      "warns": 0,
+      "name": ""
+    }
+  },
+  "users": {
+    "202499688517769": {
+      "commands": 48,
+      "warns": 0
+    },
+    "235914735431864": {
+      "commands": 0,
+      "warns": 0
+    },
+    "182326344564830": {
+      "commands": 1,
+      "warns": 0
+    },
+    "194227782811814": {
+      "commands": 0,
+      "warns": 0
+    },
+    "119305786130478": {
+      "commands": 7,
+      "warns": 0
+    },
+    "60146889830510": {
+      "commands": 1,
+      "warns": 0
+    },
+    "277958119927824": {
+      "commands": 5,
+      "warns": 0
+    },
+    "125280253390955": {
+      "commands": 11,
+      "warns": 0
+    },
+    "187342950244468": {
+      "commands": 2,
+      "warns": 0
+    },
+    "77022420332774": {
+      "commands": 0,
+      "warns": 0
+    },
+    "194373811736819": {
+      "commands": 2,
+      "warns": 0
+    },
+    "174930461216830": {
+      "commands": 22,
+      "warns": 0
+    },
+    "82661611712578": {
+      "commands": 0,
+      "warns": 0
+    },
+    "167323637960730": {
+      "commands": 17,
+      "warns": 0
+    },
+    "65949843611707": {
+      "commands": 6,
+      "warns": 0
+    },
+    "93218003771454": {
+      "commands": 3,
+      "warns": 0
+    },
+    "266348773027944": {
+      "commands": 7,
+      "warns": 0
+    },
+    "79058100551827": {
+      "commands": 3,
+      "warns": 0
+    },
+    "51506069926141": {
+      "commands": 4,
+      "warns": 0
+    },
+    "240290585645304": {
+      "commands": 7,
+      "warns": 0
+    },
+    "75458951573584": {
+      "commands": 1,
+      "warns": 0
+    },
+    "92183604498627": {
+      "commands": 0,
+      "warns": 0
+    },
+    "245655587029211": {
+      "commands": 3,
+      "warns": 0
+    },
+    "164175175221438": {
+      "commands": 1,
+      "warns": 0
+    },
+    "111764377194702": {
+      "commands": 0,
+      "warns": 0
+    },
+    "174917240807514": {
+      "commands": 7,
+      "warns": 0
+    },
+    "157187548643485": {
+      "commands": 1,
+      "warns": 0
+    },
+    "131563991875638": {
+      "commands": 5,
+      "warns": 0
+    },
+    "158914175840508": {
+      "commands": 0,
+      "warns": 0
+    },
+    "25495395635415": {
+      "commands": 0,
+      "warns": 0
+    },
+    "181450171257059": {
+      "commands": 3,
+      "warns": 0
+    },
+    "29012755742770": {
+      "commands": 2,
+      "warns": 0
+    },
+    "102143029686344": {
+      "commands": 1,
+      "warns": 0
+    },
+    "131044502147129": {
+      "commands": 2,
+      "warns": 0
+    },
+    "80209202122855": {
+      "commands": 5,
+      "warns": 0
+    },
+    "37933352513560": {
+      "commands": 1,
+      "warns": 0
+    },
+    "209826332278796": {
+      "commands": 2,
+      "warns": 0
+    },
+    "89739298369632": {
+      "commands": 3,
+      "warns": 0
+    },
+    "160365707026618": {
+      "commands": 4,
+      "warns": 0
+    },
+    "267632699830308": {
+      "commands": 3,
+      "warns": 0
+    },
+    "204479098023938": {
+      "commands": 3,
+      "warns": 0
+    },
+    "191650517274816": {
+      "commands": 1,
+      "warns": 0
+    },
+    "91075452649705": {
+      "commands": 0,
+      "warns": 0
+    },
+    "135996482027708": {
+      "commands": 0,
+      "warns": 0
+    },
+    "48516068024572": {
+      "commands": 6,
+      "warns": 0
+    },
+    "78847093559311": {
+      "commands": 1,
+      "warns": 0
+    },
+    "116965465157794": {
+      "commands": 0,
+      "warns": 0
+    },
+    "126572937875466": {
+      "commands": 0,
+      "warns": 0
+    },
+    "19765573755045": {
+      "commands": 1,
+      "warns": 0
+    },
+    "264806611341489": {
+      "commands": 0,
+      "warns": 0
+    },
+    "121676759072839": {
+      "commands": 0,
+      "warns": 0
+    },
+    "261641253994537": {
+      "commands": 0,
+      "warns": 0
+    },
+    "54512396013760": {
+      "commands": 1,
+      "warns": 0
+    },
+    "9935131795652": {
+      "commands": 1,
+      "warns": 0
+    },
+    "149718382432391": {
+      "commands": 1,
+      "warns": 0
+    },
+    "186775427354807": {
+      "commands": 1,
+      "warns": 0
+    },
+    "276922814714066": {
+      "commands": 1,
+      "warns": 0
+    },
+    "163921839316993": {
+      "commands": 3,
+      "warns": 0
+    }
+  },
+  "totalMessages": 1735,
+  "startedAt": 1797655316426
+}
