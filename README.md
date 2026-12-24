@@ -283,8 +283,14 @@ Berkas plugin baru langsung termuat tanpa restart. Helper yang digunakan oleh ba
 
 ## Kredit
 
-Valas Base adalah script base karya Zora. Script ini gratis digunakan dan bukan untuk diperjualbelikan. Apabila dilakukan recode atau reupload, sertakan kredit berikut: `@ZoraHost`.
+- **Library:** `zapo-js`
+- **Author:** Zora
+- **Base:** Noxa
 
-Fitur `.pinterest`, `.lraesthetic`, dan `.lrcode` diadaptasi dari Zackira-AI karya ZACK ([zackdev17/Zackira-AI](https://github.com/zackdev17/Zackira-AI)). Kredit penulis asli tetap diberikan kepada ZACK sebagai pengembang orisinal fitur-fitur tersebut.
+> ⚠️ **Peringatan:** Jangan hapus credits. Hargai kerja keras pembuat script.
 
-Fitur tools dari OzoraBot (`rvo`, `tovn`, `toaud`, `tomp3`, `ocr`, `hd`, `faketweet`, `tr`, `trackip`, `idch`, dan `idgc`) diadaptasi dari OzoraBot V1.3 karya ZoraHost ([ZoraHost/OzoraBotV1.3-Fixed-](https://github.com/ZoraHost/OzoraBotV1.3-Fixed-)).
+---
+
+<p align="center">
+  <sub>MIT License</sub>
+</p>
