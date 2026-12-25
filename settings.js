@@ -56,7 +56,7 @@ export default {
 
   // Setting Owner
   staff: [
-    { number: '6282124186488', role: 'owner', label: 'Zora' },
+    { number: '62812345678', role: 'owner', label: 'Zora' },
   ],
 
 
