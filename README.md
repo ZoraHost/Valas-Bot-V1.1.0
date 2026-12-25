@@ -16,8 +16,8 @@ Langkah-langkah berikut menggunakan Ubuntu atau Debian:
 sudo apt update && sudo apt install -y git curl
 curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash -
 sudo apt install -y nodejs
-git clone https://github.com/ZoraHost/Noxa-Base.git
-cd Noxa-Base
+git clone https://github.com/ZoraHost/Valas-Bot-V1.1.0.git
+cd Valas-Bot-V1.1.0
 npm install
 pm2 start index.js --name valas-bot
 pm2 save && pm2 startup
@@ -34,8 +34,8 @@ Perintah terakhir menampilkan QR pairing pada terminal. Setelah pairing berhasil
 2. Buka PowerShell atau CMD, lalu jalankan perintah berikut:
 
 ```powershell
-git clone https://github.com/ZoraHost/Noxa-Base.git
-cd Noxa-Base
+git clone https://github.com/ZoraHost/Valas-Bot-V1.1.0.git
+cd Valas-Bot-V1.1.0
 npm install
 node index.js
 ```
@@ -57,9 +57,8 @@ PM2 di Windows tidak berjalan otomatis saat sistem dinyalakan. Apabila start oto
 ```bash
 pkg update && pkg upgrade -y
 pkg install -y nodejs git ffmpeg
-git clone https://github.com/ZoraHost/Noxa-Base.git
-cd Noxa-Base
-echo 'export FFMPEG_PATH=$(which ffmpeg)' >> ~/.bashrc
+git clone https://github.com/ZoraHost/Valas-Bot-V1.1.0.git
+cd Valas-Bot-V1.1.0
 npm install
 termux-wake-lock
 node index.js
