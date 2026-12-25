@@ -2,8 +2,6 @@
   <sub>Valas Bot</sub>
 </h1>
 
----
-
 Valas Bot adalah bot WhatsApp berbasis zapo-js (Node.js). Fiturnya mencakup menu, downloader, pengelolaan grup, stiker, tools, dan fitur owner. Setiap command diimplementasikan dalam satu file plugin tersendiri, sehingga fitur dapat ditambahkan atau dihapus tanpa memengaruhi fitur lain.
 
 ## Instalasi
